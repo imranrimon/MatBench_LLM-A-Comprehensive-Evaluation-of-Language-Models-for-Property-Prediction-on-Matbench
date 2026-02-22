@@ -1,0 +1,2 @@
+technique,model,dataset,mean_rmse,std_rmse,mean_mae,std_mae
+baseline,matbert,dielectric,10.827989360521912,5.198483072520348,9.248454160485242,4.568493403635152
